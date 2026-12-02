@@ -45,6 +45,13 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+      
+      - name: Debug Repository Files
+        run: |
+          pwd
+          ls -la
+          find . -name "script.js"
+          git ls-files
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
